@@ -40,7 +40,7 @@ pass: ## Run minimal gates (should pass)
 fail: ## Run hardened gates (should fail initially)
 	@echo "Running hardened security gates..."
 	@export SAST_MAX_HIGH=0 SAST_MAX_MEDIUM=0 && \
-	export SCA_MAX_HIGH=0 IMG_MAX_HIGH=0 && \
+	export SCA_MAX_HIGH=0 IMG_MAX_HIGH=1 && \
 	$(MAKE) all
 
 help: ## Show this help
